@@ -13,7 +13,7 @@ We review open-source software for security issues and report them privately to 
 
 ## Contact
 
-- Security reports and questions: **security@4tify.io**
+- Security reports and questions: **help@4tify.io**
 - Website: https://4tify.io
 
 ## Advisories
